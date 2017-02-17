@@ -1,5 +1,3 @@
-# FAQ
-
 * Does the application need any plugins of PHP?
     * No. I even don't know how to use them.
 * I don't have a MySQL database, can I use Confession?
