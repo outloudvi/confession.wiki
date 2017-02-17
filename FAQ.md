@@ -7,6 +7,6 @@
 * Is it safe to use `root` user for this?
     * **It's not safe to use root in any website application.** But we have done some filters in order to keep your database safe. Even so, we **extremely discourage** you to use `root` on it.
 * Is it safe to launch/use a public anonymous confession website?
-    * No. Use [Tor](https://torproject.org) or [ZeroNet](https://getzeronet.io) instead.
+    * No. Use [Tor](https://torproject.org) or [ZeroNet](https://zeronet.io) instead.
 * How much time did it take to make a website like this?
     * ~6 hours until `v1.0`.
