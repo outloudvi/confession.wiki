@@ -1,5 +1,3 @@
-# How to install Confession?
-
 1. Get a MySQL database.
 2. Fill in the `config.sample.php` and rename it to `config.php`.
 3. Run `install.php` and follow the process.
